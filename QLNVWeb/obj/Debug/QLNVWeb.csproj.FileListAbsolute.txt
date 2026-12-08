@@ -1,0 +1,14 @@
+C:\Users\Kim Ngoc Diep\Downloads\QLNV-WebForms\QLNV-WebForms\QLNVWeb\bin\QLNVWeb.dll.config
+C:\Users\Kim Ngoc Diep\Downloads\QLNV-WebForms\QLNV-WebForms\QLNVWeb\bin\QLNVWeb.dll
+C:\Users\Kim Ngoc Diep\Downloads\QLNV-WebForms\QLNV-WebForms\QLNVWeb\bin\QLNVWeb.pdb
+C:\Users\Kim Ngoc Diep\Downloads\QLNV-WebForms\QLNV-WebForms\QLNVWeb\obj\Debug\QLNVWeb.csproj.AssemblyReference.cache
+C:\Users\Kim Ngoc Diep\Downloads\QLNV-WebForms\QLNV-WebForms\QLNVWeb\obj\Debug\QLNVWeb.csproj.CoreCompileInputs.cache
+C:\Users\Kim Ngoc Diep\Downloads\QLNV-WebForms\QLNV-WebForms\QLNVWeb\obj\Debug\QLNVWeb.dll
+C:\Users\Kim Ngoc Diep\Downloads\QLNV-WebForms\QLNV-WebForms\QLNVWeb\obj\Debug\QLNVWeb.pdb
+N:\ASPX\QLNV-WebForms\QLNVWeb\bin\QLNVWeb.dll.config
+N:\ASPX\QLNV-WebForms\QLNVWeb\bin\QLNVWeb.dll
+N:\ASPX\QLNV-WebForms\QLNVWeb\bin\QLNVWeb.pdb
+N:\ASPX\QLNV-WebForms\QLNVWeb\obj\Debug\QLNVWeb.csproj.AssemblyReference.cache
+N:\ASPX\QLNV-WebForms\QLNVWeb\obj\Debug\QLNVWeb.csproj.CoreCompileInputs.cache
+N:\ASPX\QLNV-WebForms\QLNVWeb\obj\Debug\QLNVWeb.dll
+N:\ASPX\QLNV-WebForms\QLNVWeb\obj\Debug\QLNVWeb.pdb
